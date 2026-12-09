@@ -85,3 +85,4 @@ if num >= 10 and num <= 20:
     print('В диапазоне')
 else:
     print('Не в диапазоне')
+enter(space)
