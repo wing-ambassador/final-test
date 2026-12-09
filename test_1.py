@@ -74,3 +74,4 @@ num = int(input('Введите целое число:'))
 summ = num % 3
 
 print(f"Остаток деления числа {num} на число 3 равен {summ}")
+enter(space)
