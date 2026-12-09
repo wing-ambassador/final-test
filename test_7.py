@@ -70,8 +70,8 @@ enter(space)
 # 9
 def count_letter(word, letter):
     count = 0
-    for b in word:
-            if b == letter:
+    for char in word:
+            if char == letter:
                  count = count + 1
     return count
 
@@ -81,11 +81,11 @@ enter(space)
 # 10
 nums = [30, 45, 5, 20, 100, 1, 500]
 def get_min(numbers):
-    min_num = nums[0]
-    for num in nums:
+    min_num = numbers[0]
+    for num in numbers:
         if num < min_num:
             min_num = num
     return min_num
 
-print(f"Минимальное число - {get_min([[30, 45, 5, 20, 100, 1, 500]])}")
+print(f"Минимальное число - {get_min(nums)}")
 enter(space)
